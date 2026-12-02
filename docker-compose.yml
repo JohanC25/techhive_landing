@@ -5,7 +5,7 @@ services:
       context: .
       dockerfile: Dockerfile
 
-    container_name: techhive-portfolio
+    container_name: techhive_landing_page
     restart: unless-stopped
 
     networks:
